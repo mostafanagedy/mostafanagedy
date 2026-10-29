@@ -20,6 +20,16 @@
 <!-- COLORED SEPARATOR -->
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:36BCF7,100:8E2DE2&height=8&width=100&section=header" width="100%"/>
 
+<div align="center">
+
+<a href="https://mostafanagedy.vercel.app" target="_blank" title="مصطفى نجدي - Mostafa Nagdy">
+  <img src="https://img.shields.io/badge/🌐_Portfolio-Live_Demo-7928CA?style=for-the-badge&logo=vercel&logoColor=white" alt="مصطفى نجدي - الموقع الشخصي" />
+</a>
+
+</div>
+
+<br/>
+
 ## 🚀 About Me
 
 I'm a passionate MERN Stack Developer focused on building modern, scalable, and user-friendly web applications.
