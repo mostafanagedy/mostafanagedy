@@ -1,13 +1,13 @@
 <!-- WAVING HEADER -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117,36BCF7&height=280&section=header&text=Mostafa%20Nagdy&fontSize=70&fontColor=FFFFFF&animation=twinkling&fontAlignY=35&desc=Full%20Stack%20MERN%20Developer%20%7C%20AWS%20Enthusiast&descAlignY=55&descSize=22" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117,36BCF7&height=280&section=header&text=Mostafa%20Nagedy&fontSize=70&fontColor=FFFFFF&animation=twinkling&fontAlignY=35&desc=Full%20Stack%20MERN%20Developer%20%7C%20AWS%20Enthusiast&descAlignY=55&descSize=22" width="100%"/>
 </div>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?size=24&duration=3000&color=36BCF7&center=true&vCenter=true&width=800&lines=MERN+Stack+Developer;React.js+Enthusiast;Node.js+%7C+Express.js+%7C+MongoDB;AWS+Cloud+Learner;Building+Scalable+Web+Applications" />
 </p>
 
-<h1 align="center">👨‍💻 Mostafa Nagdy</h1>
+<h1 align="center">👨‍💻 Mostafa Nagedy</h1>
 <h3 align="center">MERN Stack Developer | React.js Specialist | AWS Learner</h3>
 
 <p align="center">
@@ -22,7 +22,7 @@
 
 <div align="center">
 
-<a href="https://mostafanagedy.vercel.app" target="_blank" title="مصطفى نجدي - Mostafa Nagdy">
+<a href="https://mostafanagedy.vercel.app" target="_blank" title="مصطفى نجدي - Mostafa Nagedy">
   <img src="https://img.shields.io/badge/🌐_Portfolio-Live_Demo-7928CA?style=for-the-badge&logo=vercel&logoColor=white" alt="مصطفى نجدي - الموقع الشخصي" />
 </a>
 
